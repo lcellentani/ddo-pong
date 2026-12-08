@@ -19,7 +19,7 @@ Anyone can take the journey. It opens with a short intake where the learner desc
 - Cover milestones M1 to M6 completely. Doing every session produces the playable game and the M6 stress report.
 - Each milestone meets the definition of done in handoff section 10.
 - Each session fits the session length the learner chose (default 45 to 60 minutes).
-- Link each session to the relevant parts of Richard Fabian's *Data-Oriented Design* (ISBN 9781916478701), as optional reading for consolidation.
+- Link each session to the relevant sections of Richard Fabian's *Data-Oriented Design*, as optional reading for consolidation. The course uses the free online edition (https://www.dataorienteddesign.com/dodbook/), so every learner can follow the readings.
 
 ## Non-goals
 
@@ -90,7 +90,7 @@ The intake opens the run, before S00. Claude asks the questions in `intake.md` a
 3. **Background:** the kind of software they usually build (games and engines, tools, web, embedded, data). It picks the analogies: an OOP class hierarchy for an engine programmer, a database schema for a web developer.
 4. **Why they're taking it,** and what would make it a waste of time for them.
 5. **Session length.**
-6. **The book:** whether they have it to hand.
+6. **Readings:** whether they want a suggested reading from the online edition at the end of each session.
 7. **Tests and CMake boilerplate:** whether they write them, delegate them, or decide per exercise.
 
 `profile.md` ends with a **calibration** section that turns the answers into instructions for writing sessions:
@@ -101,7 +101,7 @@ The intake opens the run, before S00. Claude asks the questions in `intake.md` a
 | C++ support | From explaining each feature an exercise needs, to none |
 | Exercise scaffolding | From step-by-step with signatures given, to a goal plus constraints only |
 | Orientation | Full S00, or condensed for learners who know an ECS. It is never skipped, because an ECS is not the same thing as DOD |
-| Reading | A book reading per session, or fuller self-contained concept text without one |
+| Reading | A linked reading per session, or none, with fuller self-contained concept text |
 
 The learner can revise the profile at any point, for example after finding M1 easier than expected. A revision applies from the next session written and is recorded in the profile with the date.
 
@@ -158,7 +158,7 @@ That totals about 18 to 21 units, before any splits for session length.
 - The exact unit list, splits and titles, within the arc above, for the course owner to approve in the syllabus.
 - The wording of `intake.md` and how each answer maps onto the calibration dials.
 - The concept text and exercises of each session, written just before it is taken.
-- The reading map. Chapter and section titles are taken from the book's table of contents, and the course owner checks them against the print copy, since numbering may differ between editions.
+- The reading map. It links each unit to chapter pages of the online edition and names sections by title. The online edition omits some chapters of the print one, so readings use only what it contains.
 - Calls made without the course owner, flagged for checking:
   - A repo holds one run. Other learners start from the `journey-start` tag in their own clone or branch.
   - Ludo's run, the first, continues on `main` with small commits, as in M0.
