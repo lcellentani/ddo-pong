@@ -29,6 +29,10 @@ ctest --preset debug
 
 Presets: `debug`, `release`, `asan`. Run clang-tidy with `cmake --workflow --preset tidy`. Definition of done for a milestone: handoff section 10.
 
+## Learning journey
+
+The milestones are built through a guided DOD course in `docs/journey/`. When asked to start, continue or resume the journey, follow `docs/journey/README.md`.
+
 ## Precedence
 
 The handoff and this file win over kitbash skills. Flag any conflict to Ludo. Known conflicts with `cpp-engine-conventions`:
